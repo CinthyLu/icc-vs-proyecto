@@ -1,0 +1,9 @@
+ruido,filtro,PSNR_dB
+gaussiano,ruidosa,22.443701807849447
+gaussiano,media,26.573905434765294
+gaussiano,mediana,27.859006358608873
+gaussiano,gaussiano,28.65671292004279
+sal_pimienta,ruidosa,17.9639360169325
+sal_pimienta,media,25.51076648063415
+sal_pimienta,mediana,29.541996780665603
+sal_pimienta,gaussiano,26.345797076714696

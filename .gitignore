@@ -1,19 +1,32 @@
-# Datasets públicos originales: pesan varios GB, se citan con su enlace
+
+# Datasets públicos originales: pesan varios GB
 zips/
 dataset/
 Original Image/
 GroceryStoreDataset/
 
-# Material de clase y de otras materias
+# Material de clase y otras materias
 *.pdf
 *.docx
 
-# Jupyter
+# Entorno virtual de Python
+.venv/
+
+# Archivos temporales de Python y Jupyter
+__pycache__/
+*.pyc
 .ipynb_checkpoints/
 
-# Fase 2 en pausa: no subir por ahora
-Fase2_Preprocesamiento/
+# Imágenes generadas durante el preprocesamiento
 data/preprocesada/
 
-# Fotos propias originales: se comparten por Google Drive (pesan varios GB)
+# Fotos propias originales compartidas por Google Drive
 data/base/propio/
+
+# Fase 2: ignorar imágenes de anotación, pero conservar los JSON
+data/anotaciones_muestra/*.jpg
+data/anotaciones_muestra/*.jpeg
+data/anotaciones_muestra/*.png
+
+# Resultados temporales de ejecución
+Fase2_Preprocesamiento/salidas/exclusiones_manuales.csv
