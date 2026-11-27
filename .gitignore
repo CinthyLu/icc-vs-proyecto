@@ -30,3 +30,5 @@ data/anotaciones_muestra/*.png
 
 # Resultados temporales de ejecución
 Fase2_Preprocesamiento/salidas/exclusiones_manuales.csv
+
+data/base/nucleo_spike2/*.zip
